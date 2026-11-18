@@ -84,18 +84,25 @@
     <section id="projetos" class="section projects" aria-labelledby="projects-title">
       <div class="shell">
         <header class="section-title"><p>03 · Projetos em destaque</p><h2 id="projects-title">Problema, método<br>e entrega.</h2></header>
-        <article class="case case-main">
-          <div class="case-media"><img src="assets/avanco-simulados.png" alt="Ilustração da experiência do Avanço Simulados em um notebook" width="1455" height="1035"><span>Beta por convite</span></div>
-          <div class="case-content"><p class="case-number">Case 01 · SaaS educacional</p><h3>Avanço Simulados</h3><p class="case-lead">Transforma materiais em PDF em simulados interativos com evidências rastreáveis e acompanhamento de desempenho.</p>
-            <div class="case-section"><h4>Problema</h4><p>Criar avaliações úteis a partir de documentos extensos sem perder o vínculo com o conteúdo original.</p></div>
-            <div class="case-section"><h4>Abordagem</h4><p>Extração e OCR no navegador, processamento em lotes, RAG com evidência por página, vetores isolados e geração controlada por LLM.</p></div>
-            <div class="case-result"><div><strong>50</strong><span>questões por simulado</span></div><div><strong>PDF</strong><span>original não persistido</span></div><div><strong>RAG</strong><span>fontes por página</span></div></div>
-            <div class="case-actions"><a class="button button-dark" href="https://avancositequestions.vercel.app/" target="_blank" rel="noreferrer">Abrir aplicação ↗</a><a href="https://github.com/carlosanjoss/simulado_avanco_concursos" target="_blank" rel="noreferrer">Código ↗</a></div>
+        <article class="case case-main dashboard-case">
+          <div class="dashboard-showcase" aria-label="Representação visual do Dashboard Radar de Ódio">
+            <div class="dash-top"><span><i></i> Radar de Ódio</span><small>Visão analítica</small></div>
+            <div class="dash-filters"><span>Período</span><span>Plataforma</span><span>Classificação</span><span>Tipos de preconceito</span></div>
+            <div class="dash-kpis"><div><small>Registros validados</small><strong>401.905</strong><em>7 fontes</em></div><div><small>Intervalo de confiança</small><strong>95%</strong><em>Wilson</em></div><div><small>Média móvel</small><strong>7 dias</strong><em>série temporal</em></div></div>
+            <div class="dash-chart"><div class="dash-chart-head"><span>Evolução diária</span><small>volume classificado</small></div><svg viewBox="0 0 620 210" role="img" aria-label="Gráfico ilustrativo de evolução diária"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6d5f" stop-opacity=".55"/><stop offset="1" stop-color="#ff6d5f" stop-opacity="0"/></linearGradient></defs><path d="M10 168 L64 144 L116 153 L168 108 L220 126 L272 81 L324 98 L376 55 L428 72 L480 35 L532 62 L610 24 L610 200 L10 200 Z" fill="url(#area)"/><polyline points="10,168 64,144 116,153 168,108 220,126 272,81 324,98 376,55 428,72 480,35 532,62 610,24" fill="none" stroke="#ff806f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div class="dash-bottom"><div><span>Plataformas</span><b style="--w:82%"></b><b style="--w:64%"></b><b style="--w:46%"></b></div><div class="donut"><span>12</span><small>páginas<br>analíticas</small></div></div>
+          </div>
+          <div class="case-content"><p class="case-number">Case 01 · Analytics e PLN</p><h3>Dashboard Radar de Ódio</h3><p class="case-lead">Painel analítico para investigar prevalência, categorias, evolução temporal, plataformas, redes e qualidade dos dados classificados por modelos BERT.</p>
+            <div class="case-section"><h4>Problema</h4><p>Explorar um pipeline volumoso de classificação de discurso de ódio sem perder contexto, comparabilidade e confiança estatística.</p></div>
+            <div class="case-section"><h4>Abordagem</h4><p>SPA em React e TypeScript, API Fastify com consultas PostgreSQL parametrizadas e gráficos ECharts, com filtros globais persistidos na URL.</p></div>
+            <div class="case-section"><h4>Entrega</h4><p>Doze páginas responsivas, tema claro/escuro, IC de Wilson, comparativo temporal, média móvel e painel dedicado à qualidade dos dados.</p></div>
+            <div class="case-result"><div><strong>12</strong><span>páginas analíticas</span></div><div><strong>95%</strong><span>intervalo de Wilson</span></div><div><strong>7 dias</strong><span>média móvel</span></div></div>
+            <div class="case-actions"><a class="button button-dark" href="https://github.com/carlosanjoss/dashboard_radar" target="_blank" rel="noreferrer">Ver repositório ↗</a></div>
           </div>
         </article>
         <div class="case-grid">
-          <article class="case-small"><div class="mini-viz budget-viz" aria-hidden="true"><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><span>Acompanhamento 2018–2019</span></div><p class="case-number">Case 02 · Business Intelligence</p><h3>Acompanhamento orçamentário</h3><p>Preparação das bases, dimensão calendário, modelagem analítica e páginas de acompanhamento e visão geográfica em Power BI.</p><div class="case-tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>ETL</span></div></article>
-          <article class="case-small"><div class="mini-viz pipeline-viz" aria-hidden="true"><span>API</span><i>→</i><span>Python</span><i>→</i><span>MongoDB</span><i>→</i><span>BI</span></div><p class="case-number">Case 03 · Data pipeline</p><h3>Dados de esports para produto</h3><p>Integração e validação de APIs, análise de tendências e anomalias e dashboards de desempenho para decisões de produto.</p><div class="case-tags"><span>Python</span><span>APIs</span><span>MongoDB</span><span>Power BI</span></div></article>
+          <article class="case-small"><div class="mini-viz pipeline-viz" aria-hidden="true"><span>PDF</span><i>→</i><span>OCR</span><i>→</i><span>RAG</span><i>→</i><span>Quiz</span></div><p class="case-number">Case 02 · SaaS educacional</p><h3>Avanço Simulados</h3><p>Plataforma que transforma materiais em PDF em simulados interativos com evidências por página, biblioteca e relatórios de desempenho.</p><div class="case-tags"><span>Next.js</span><span>PostgreSQL</span><span>RAG</span><span>LLMs</span></div></article>
+          <article class="case-small"><div class="mini-viz budget-viz" aria-hidden="true"><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><span>Acompanhamento 2018–2019</span></div><p class="case-number">Case 03 · Business Intelligence</p><h3>Acompanhamento orçamentário</h3><p>Preparação das bases, dimensão calendário, modelagem analítica e páginas de acompanhamento e visão geográfica em Power BI.</p><div class="case-tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>ETL</span></div></article>
         </div>
       </div>
     </section>
