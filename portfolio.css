@@ -22,7 +22,7 @@ a:hover{text-decoration-thickness:2px}
 .site-head nav a{font-size:.91rem}
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr);column-gap:clamp(1.6rem,5vw,4.5rem);padding-top:clamp(3rem,8.5vw,7rem);align-items:end;position:relative}
 .hero>.hero-main,.hero>.hero-side{grid-row:1}
-.hero h1{font-size:clamp(4.1rem,13vw,10.2rem);letter-spacing:-.09em;line-height:.84;margin:.22em 0 .075em}
+.hero h1{font-size:clamp(4.1rem,12vw,9.5rem);letter-spacing:-.04em;line-height:.84;margin:.22em 0 .075em}
 .label{color:var(--mark);font-size:.82rem;letter-spacing:.075em;text-transform:uppercase;font-weight:750}
 .hero-side{padding-bottom:.2rem}
 .lede{font:400 clamp(1.4rem,2.5vw,1.95rem)/1.25 var(--serif);letter-spacing:-.022em}
