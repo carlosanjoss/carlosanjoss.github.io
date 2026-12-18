@@ -3,122 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carlos Eduardo | Portfólio de Dados e IA</title>
-  <meta name="description" content="Portfólio de Carlos Eduardo de Melo Pereira dos Anjos: Ciência de Dados, Machine Learning, IA aplicada, engenharia de dados e Business Intelligence.">
-  <meta name="theme-color" content="#081c24">
-  <meta property="og:title" content="Carlos Eduardo | Portfólio de Dados e IA">
-  <meta property="og:description" content="Projetos e experiência em Ciência de Dados, Machine Learning, engenharia de dados e IA aplicada.">
-  <meta property="og:type" content="website"><meta property="og:url" content="https://carlosanjoss.github.io/"><meta property="og:image" content="https://carlosanjoss.github.io/og.png">
+  <title>Carlos Eduardo | Ciência de dados e PLN</title>
+  <meta name="description" content="Projetos de Carlos Eduardo de Melo Pereira dos Anjos em ciência de dados, processamento de linguagem natural e engenharia de dados.">
+  <meta name="theme-color" content="#edede5">
+  <meta property="og:title" content="Carlos Eduardo | Ciência de dados e PLN">
+  <meta property="og:description" content="Pipelines de dados, avaliação de modelos em português e produtos analíticos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carlosanjoss.github.io/">
   <link rel="canonical" href="https://carlosanjoss.github.io/">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header">
-    <div class="shell nav-wrap">
-      <a class="brand" href="#inicio" aria-label="Ir para o início"><span>CE</span><strong>Carlos Eduardo</strong></a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-button><span class="sr-only">Abrir menu</span><i></i><i></i></button>
-      <nav id="menu-principal" class="main-nav" aria-label="Navegação principal" data-menu><a href="#sobre">Sobre</a><a href="#competencias">Competências</a><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav>
-    </div>
+  <header class="site-head shell">
+    <a href="#inicio" class="wordmark">Carlos Eduardo<span aria-hidden="true">.</span></a>
+    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav>
   </header>
 
-  <main id="conteudo">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="shell hero-frame">
-        <div class="hero-copy">
-          <p class="overline">Portfólio profissional · 2026</p>
-          <h1 id="hero-title"><span>Dados &amp; IA</span> que saem do experimento e chegam à decisão.</h1>
-          <p class="hero-role">Cientista de Dados · Engenheiro de IA/ML</p>
-          <p class="hero-text">Sou Carlos Eduardo. Desenvolvo pipelines reprodutíveis, aplicações de IA e produtos analíticos com Python, SQL, Machine Learning e visualização.</p>
-          <div class="hero-actions"><a class="button button-light" href="#projetos">Ver projetos <span>↓</span></a><a class="text-action" href="assets/curriculo-carlos-eduardo.pdf" download>Baixar currículo ↗</a></div>
+  <main id="conteudo" tabindex="-1">
+    <section id="sobre" class="hero shell" aria-labelledby="intro-title">
+      <span id="about"></span>
+      <div class="hero-main">
+        <p class="label">Portfólio de ciência de dados</p>
+        <h1 id="intro-title">Carlos<br>Eduardo<span>.</span></h1>
+      </div>
+      <div class="hero-side">
+        <p class="lede">Construo pipelines de dados e avalio modelos que trabalham com texto em português.</p>
+        <p>Sou formado em Matemática e mestrando em Computação na UFS. Meu trabalho hoje vai da coleta de dados à avaliação de modelos de linguagem e à construção de ferramentas de análise.</p>
+        <div class="links"><a href="#projetos">Explorar projetos</a><a href="assets/curriculo-carlos-eduardo.pdf" download>Baixar currículo <span class="file-type">PDF</span></a></div>
+      </div>
+      <div class="byline"><span>Carlos Eduardo de Melo Pereira dos Anjos</span><span>Aracaju, Sergipe</span></div>
+    </section>
+
+    <section id="projetos" class="projects shell" aria-labelledby="projects-title">
+      <span id="projects"></span>
+      <header class="section-head">
+        <h2 id="projects-title">Projetos selecionados</h2>
+        <p>Engenharia de dados, PLN e produto</p>
+      </header>
+
+      <article id="pipeline" class="project feature">
+        <div class="project-copy">
+          <p class="label">Engenharia de dados · Pesquisa UFS</p>
+          <h3>Social Data Pipeline</h3>
+          <p>Organizei dados de sete plataformas em uma base reprodutível para pesquisa, preservando a origem e o vínculo entre posts e comentários.</p>
+          <p>O pipeline mantém os dados brutos no MongoDB, normaliza e valida os registros em PostgreSQL e carrega um modelo dimensional no DuckDB para consultas analíticas.</p>
+          <div class="links"><a href="https://github.com/carlosanjoss/social_data_pipeline">Código no GitHub</a><a href="posts/social-data-pipeline.html">Nota técnica <span class="file-type">EN</span></a></div>
         </div>
-        <div class="hero-visual" aria-label="Resumo visual de atuação em dados">
-          <div class="visual-top"><span>Visão geral</span><span>03 anos de experiência</span></div>
-          <div class="chart-card">
-            <div class="chart-label"><span>Dados validados</span><strong>401.905</strong></div>
-            <div class="bars" aria-hidden="true"><i style="--h:42%"></i><i style="--h:61%"></i><i style="--h:54%"></i><i style="--h:78%"></i><i style="--h:69%"></i><i style="--h:93%"></i><i style="--h:84%"></i></div>
-          </div>
-          <div class="visual-grid"><div><span>100k+</span><small>registros comerciais</small></div><div><span>07</span><small>fontes integradas</small></div><div><span>PT / EN</span><small>português e inglês</small></div><div><span>UFS</span><small>mestrado em andamento</small></div></div>
-          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        </div>
-        <div class="hero-footer"><span>Carlos Eduardo de Melo Pereira dos Anjos</span><span>Aracaju · Brasil · Remoto</span><span>Disponível para oportunidades</span></div>
+        <aside class="numbers" aria-label="Volumes da base">
+          <div><strong>534.159</strong><span>registros brutos</span></div>
+          <div><strong>401.905</strong><span>registros validados</span></div>
+          <p>Volumes reportados para o projeto. Não representam uma contagem em tempo real.</p>
+        </aside>
+      </article>
+
+      <article id="radar" class="project">
+        <p class="label">Visualização · PLN</p>
+        <div class="project-copy"><h3>Dashboard Radar de Ódio</h3>
+        <p>Um painel para explorar resultados da classificação de discurso de ódio por modelos BERT. Implementei filtros de plataforma e período, comparações temporais e gráficos de prevalência.</p>
+        <p>A interface combina React e ECharts com uma API Fastify que consulta o PostgreSQL. O painel mantém os filtros no endereço da página para compartilhar um recorte específico da análise.</p>
+        <div class="links"><a href="https://github.com/carlosanjoss/dashboard_radar">Código no GitHub</a></div></div>
+      </article>
+
+      <article id="gemma" class="project">
+        <p class="label">Inferência local · PLN</p>
+        <div class="project-copy"><h3>Gemma Hate Inference</h3>
+        <p>Experimento separado do painel BERT. Usei Gemma 3 no Ollama para classificar textos em português, com respostas estruturadas e resultados gravados em PostgreSQL para análise posterior.</p>
+        <div class="links"><a href="https://github.com/carlosanjoss/gema_hate">Código no GitHub</a><a href="posts/local-llm-evaluation.html">Nota sobre avaliação <span class="file-type">EN</span></a></div></div>
+      </article>
+
+      <article id="avanco" class="project">
+        <p class="label">Produto educacional · IA aplicada</p>
+        <div class="project-copy"><h3>Avanço Simulados</h3>
+        <p>Aplicação que transforma material didático em PDF em questões para estudo. Trabalhei no fluxo de extração do texto, geração das perguntas e validação do simulado antes de disponibilizá-lo ao estudante.</p>
+        <p>O sistema verifica, por exemplo, se há enunciados duplicados ou se o conjunto gerado está incompleto antes de salvá-lo.</p></div>
+      </article>
+    </section>
+
+    <section id="experiencia" class="experience shell" aria-labelledby="experience-title">
+      <header class="section-head"><h2 id="experience-title">Experiência</h2></header>
+      <dl class="experience-list">
+        <div><dt>Universidade Federal de Sergipe</dt><dd>Pesquisa em computação e PLN. Pipelines de coleta e validação, inferência e painéis para análise de discurso de ódio.</dd></div>
+        <div><dt>Avanço Concursos</dt><dd>Dados comerciais e educacionais. ETL, modelagem para Power BI e acompanhamento de indicadores.</dd></div>
+        <div><dt>RushFlows</dt><dd>Pipelines em Python, MongoDB e análise de dados de esports.</dd></div>
+      </dl>
+      <div id="competencias" class="tooling">
+        <h3>Ferramentas em uso</h3><p>Python, SQL, PostgreSQL, DuckDB, MongoDB, scikit-learn, PyTorch, Power BI, FastAPI, React e Git.</p>
       </div>
     </section>
 
-    <section id="sobre" class="section about" aria-labelledby="about-title">
-      <div class="shell">
-        <header class="section-title"><p>01 · Quem sou</p><h2 id="about-title">Base quantitativa.<br>Visão de produto.</h2></header>
-        <div class="about-layout">
-          <aside class="about-profile">
-            <div class="profile-monogram">CE</div>
-            <h3>Carlos Eduardo</h3><p>Cientista de Dados</p>
-            <div class="profile-copy"><strong>Minha abordagem</strong><p>Gosto de entender o problema antes de escolher a ferramenta. Busco análises claras, sistemas rastreáveis e entregas que possam ser usadas por pessoas reais.</p></div>
-            <div class="profile-links"><a href="https://github.com/carlosanjoss" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/carlos-eduardo-de-melo-pereira-dos-anjos-7416bb205/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
-          </aside>
-          <div class="about-content">
-            <div class="about-intro"><p>Cientista de Dados com experiência em aprendizado de máquina, PLN, IA generativa e engenharia de dados. Trabalho entre pesquisa, produto e análise para transformar dados complexos em sistemas confiáveis e decisões compreensíveis.</p></div>
-            <div class="about-columns">
-              <article><span>Formação</span><h3>Mestrado em Ciência da Computação</h3><p>UFS · Computação Inteligente e PLN<br>2026–2028 · Em andamento</p><h3>Bacharelado em Matemática</h3><p>UFS · 2019–2024</p></article>
-              <article><span>Experiência</span><h3>UFS</h3><p>Cientista de Dados · Mai 2026–atual</p><h3>Avanço Concursos</h3><p>Cientista de Dados · 2024–2026</p><h3>RushFlows</h3><p>Analista de Dados · 2025</p></article>
-            </div>
-            <div class="principles"><span>Rastreabilidade</span><span>Reprodutibilidade</span><span>Clareza</span><span>Impacto</span></div>
-          </div>
-        </div>
-      </div>
+    <section id="writing" class="notes shell" aria-labelledby="notes-title">
+      <header class="section-head"><h2 id="notes-title">Notas técnicas</h2><p>Textos em inglês</p></header>
+      <ul>
+        <li><a href="posts/social-data-pipeline.html">Building a multi-source social data pipeline</a></li>
+        <li><a href="posts/local-llm-evaluation.html">Evaluating local LLMs beyond a single accuracy score</a></li>
+        <li><a href="posts/adaptive-voice-authentication.html">Adaptive thresholds for voice authentication</a></li>
+      </ul>
     </section>
 
-    <section id="competencias" class="section skills" aria-labelledby="skills-title">
-      <div class="shell">
-        <header class="section-title section-title-light"><p>02 · Competências técnicas</p><h2 id="skills-title">Do dado bruto<br>ao produto.</h2></header>
-        <div class="skill-board">
-          <article class="skill-panel panel-teal"><span>01</span><h3>Ciência de Dados &amp; ML</h3><p>Python, SQL, Pandas, NumPy, scikit-learn, PyTorch e TensorFlow.</p><ul><li>Análise estatística</li><li>Engenharia de atributos</li><li>Classificação e regressão</li><li>Segmentação</li></ul></article>
-          <article class="skill-panel panel-sand"><span>02</span><h3>PLN &amp; IA generativa</h3><p>Transformers, Hugging Face, LLMs, RAG, PEFT/LoRA, NLI e Ollama.</p><ul><li>Inferência estruturada</li><li>Recuperação de contexto</li><li>Avaliação de modelos</li><li>ChromaDB</li></ul></article>
-          <article class="skill-panel panel-coral"><span>03</span><h3>Engenharia de Dados</h3><p>PostgreSQL, MongoDB, DuckDB, ETL/ELT, Kafka, BigQuery e GCP.</p><ul><li>Pipelines reprodutíveis</li><li>Qualidade de dados</li><li>Docker e Git</li><li>APIs com FastAPI</li></ul></article>
-          <article class="skill-panel panel-ice"><span>04</span><h3>Analytics &amp; BI</h3><p>Power BI, Streamlit, Matplotlib, KPIs e modelagem dimensional.</p><ul><li>Dashboards interativos</li><li>Análise exploratória</li><li>Storytelling com dados</li><li>Relatórios executivos</li></ul></article>
-        </div>
+    <section id="contato" class="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div><p class="label">Contato</p><h2 id="contact-title">Vamos conversar?</h2></div>
+        <div><a class="email" href="mailto:carlosdeemelo@gmail.com">carlosdeemelo@gmail.com</a><div class="links"><a href="https://github.com/carlosanjoss">GitHub</a><a href="https://www.linkedin.com/in/carlos-eduardo-de-melo-pereira-dos-anjos-7416bb205/">LinkedIn</a><a href="assets/curriculo-carlos-eduardo.pdf" download>Currículo <span class="file-type">PDF</span></a></div></div>
       </div>
     </section>
-
-    <section id="projetos" class="section projects" aria-labelledby="projects-title">
-      <div class="shell">
-        <header class="section-title"><p>03 · Projetos em destaque</p><h2 id="projects-title">Problema, método<br>e entrega.</h2></header>
-        <article class="case case-main dashboard-case">
-          <div class="dashboard-showcase" aria-label="Representação visual do Dashboard Radar de Ódio">
-            <div class="dash-top"><span><i></i> Radar de Ódio</span><small>Visão analítica</small></div>
-            <div class="dash-filters"><span>Período</span><span>Plataforma</span><span>Classificação</span><span>Tipos de preconceito</span></div>
-            <div class="dash-kpis"><div><small>Registros validados</small><strong>401.905</strong><em>7 fontes</em></div><div><small>Intervalo de confiança</small><strong>95%</strong><em>Wilson</em></div><div><small>Média móvel</small><strong>7 dias</strong><em>série temporal</em></div></div>
-            <div class="dash-chart"><div class="dash-chart-head"><span>Evolução diária</span><small>volume classificado</small></div><svg viewBox="0 0 620 210" role="img" aria-label="Gráfico ilustrativo de evolução diária"><defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6d5f" stop-opacity=".55"/><stop offset="1" stop-color="#ff6d5f" stop-opacity="0"/></linearGradient></defs><path d="M10 168 L64 144 L116 153 L168 108 L220 126 L272 81 L324 98 L376 55 L428 72 L480 35 L532 62 L610 24 L610 200 L10 200 Z" fill="url(#area)"/><polyline points="10,168 64,144 116,153 168,108 220,126 272,81 324,98 376,55 428,72 480,35 532,62 610,24" fill="none" stroke="#ff806f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="dash-bottom"><div><span>Plataformas</span><b style="--w:82%"></b><b style="--w:64%"></b><b style="--w:46%"></b></div><div class="donut"><span>12</span><small>páginas<br>analíticas</small></div></div>
-          </div>
-          <div class="case-content"><p class="case-number">Case 01 · Analytics e PLN</p><h3>Dashboard Radar de Ódio</h3><p class="case-lead">Painel analítico para investigar prevalência, categorias, evolução temporal, plataformas, redes e qualidade dos dados classificados por modelos BERT.</p>
-            <div class="case-section"><h4>Problema</h4><p>Explorar um pipeline volumoso de classificação de discurso de ódio sem perder contexto, comparabilidade e confiança estatística.</p></div>
-            <div class="case-section"><h4>Abordagem</h4><p>SPA em React e TypeScript, API Fastify com consultas PostgreSQL parametrizadas e gráficos ECharts, com filtros globais persistidos na URL.</p></div>
-            <div class="case-section"><h4>Entrega</h4><p>Doze páginas responsivas, tema claro/escuro, IC de Wilson, comparativo temporal, média móvel e painel dedicado à qualidade dos dados.</p></div>
-            <div class="case-result"><div><strong>12</strong><span>páginas analíticas</span></div><div><strong>95%</strong><span>intervalo de Wilson</span></div><div><strong>7 dias</strong><span>média móvel</span></div></div>
-            <div class="case-actions"><a class="button button-dark" href="https://github.com/carlosanjoss/dashboard_radar" target="_blank" rel="noreferrer">Ver repositório ↗</a></div>
-          </div>
-        </article>
-        <div class="case-grid">
-          <article class="case-small"><div class="mini-viz pipeline-viz" aria-hidden="true"><span>PDF</span><i>→</i><span>OCR</span><i>→</i><span>RAG</span><i>→</i><span>Quiz</span></div><p class="case-number">Case 02 · SaaS educacional</p><h3>Avanço Simulados</h3><p>Plataforma que transforma materiais em PDF em simulados interativos com evidências por página, biblioteca e relatórios de desempenho.</p><div class="case-tags"><span>Next.js</span><span>PostgreSQL</span><span>RAG</span><span>LLMs</span></div></article>
-          <article class="case-small"><div class="mini-viz budget-viz" aria-hidden="true"><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><span>Acompanhamento 2018–2019</span></div><p class="case-number">Case 03 · Business Intelligence</p><h3>Acompanhamento orçamentário</h3><p>Preparação das bases, dimensão calendário, modelagem analítica e páginas de acompanhamento e visão geográfica em Power BI.</p><div class="case-tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>ETL</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experiencia" class="section experience" aria-labelledby="experience-title">
-      <div class="shell"><header class="section-title"><p>04 · Experiência</p><h2 id="experience-title">Pesquisa, negócio<br>e produto.</h2></header>
-        <div class="timeline">
-          <article><time>Mai 2026 — atual</time><div><h3>Universidade Federal de Sergipe</h3><p>Cientista de Dados</p></div><ul><li>Pipeline com sete fontes: 534.159 registros brutos e 401.905 validados.</li><li>Modelos, inferência reprodutível e dashboards de monitoramento.</li><li>Plataforma web para orquestração de coletores, saúde e logs.</li></ul></article>
-          <article><time>Mar 2024 — mar 2026</time><div><h3>Avanço Concursos</h3><p>Cientista de Dados</p></div><ul><li>Mais de 100 mil registros comerciais analisados.</li><li>Power BI, KPIs, automação de ETL/ELT e experimentos de ML.</li><li>Produtos com FastAPI, RAG, modelos locais e IA aplicada.</li></ul></article>
-          <article><time>Jan — dez 2025</time><div><h3>RushFlows</h3><p>Analista de Dados</p></div><ul><li>Pipelines reutilizáveis em Python para dados de esports.</li><li>MongoDB, análise exploratória e dashboards de KPIs.</li><li>Datasets, notebooks e scripts versionados em Git.</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contato" class="contact" aria-labelledby="contact-title"><div class="shell contact-grid"><div><p>05 · Contato</p><h2 id="contact-title">Vamos transformar dados em uma entrega real.</h2></div><div><p>Aberto a oportunidades em Ciência de Dados, Machine Learning, Engenharia de IA e Analytics.</p><a class="contact-email" href="mailto:carlosdeemelo@gmail.com">carlosdeemelo@gmail.com ↗</a><div class="contact-links"><a href="https://github.com/carlosanjoss" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/carlos-eduardo-de-melo-pereira-dos-anjos-7416bb205/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="assets/curriculo-carlos-eduardo.pdf" download>Currículo ↓</a></div></div></div></section>
   </main>
-  <footer class="site-footer"><div class="shell"><span>© <span data-year>2026</span> Carlos Eduardo</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+  <footer class="site-footer shell"><span>© 2026 Carlos Eduardo</span><a href="#inicio">Voltar ao início</a></footer>
 </body>
 </html>
