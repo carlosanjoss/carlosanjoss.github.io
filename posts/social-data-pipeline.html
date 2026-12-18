@@ -7,14 +7,33 @@
   <meta property="og:title" content="Building a Multi-source Social Data Pipeline"><meta property="og:description" content="A practical architecture for collection, normalization, lineage, and reproducible analysis."><meta property="og:type" content="article">
   <meta name="theme-color" content="#0c151b">
   <link rel="icon" href="../assets/portfolio-scifi-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../notes.css">
+  <link rel="stylesheet" href="../portfolio.css?v=scifi-notes-2">
+  <link rel="stylesheet" href="../notes.css?v=scifi-notes-2">
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#content">Skip to main content</a>
-  <header class="site-header"><div class="container nav-wrap"><a class="wordmark" href="../index.html">Carlos Eduardo<span>/notes</span></a><nav aria-label="Primary navigation"><a href="../index.html#writing">Writing</a><a href="../index.html#projects">Projects</a><a href="../index.html#about">About</a></nav></div></header>
+  <header class="site-head shell" lang="pt-BR">
+    <a href="../#inicio" class="wordmark"><span class="logomark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 12V5h7M24 16v7h-7M5 23l18-18M15 5h8v8" stroke="currentColor" stroke-width="1.5"/></svg></span> Carlos Eduardo</a>
+    <nav aria-label="Navegação principal"><a href="../#projetos">Projetos</a><a href="../#experiencia">Experiência</a><a href="../#writing">Notas</a><a href="../#contato">Contato</a></nav>
+  </header>
   <main id="content" tabindex="-1">
-    <header class="article-header"><div class="container"><a class="back" href="../index.html">← Back to all notes</a><p class="kicker">Data Engineering · Architecture</p><h1>Building a multi-source social data pipeline without losing traceability</h1><p class="article-deck">A practical way to separate collection, normalization, and analytics while keeping every transformation understandable and reproducible.</p><div class="article-meta"><span>Engineering note</span><span>8 min read</span><span>Carlos Eduardo</span></div></div></header>
-    <div class="article-layout container">
+    <header class="article-header shell" aria-labelledby="note-title">
+      <div class="article-intro">
+        <a class="back" href="../#writing">Back to all notes</a>
+        <p class="label kicker">Data Engineering · Architecture</p>
+        <h1 id="note-title">Building a multi-source social data pipeline without losing traceability</h1>
+        <p class="article-deck">A practical way to separate collection, normalization, and analytics while keeping every transformation understandable and reproducible.</p>
+      </div>
+      <aside class="note-panel" aria-label="Reading information">
+        <div class="note-panel-heading"><strong>Technical notes</strong><span>01 / 03</span></div>
+        <dl class="article-meta">
+          <div><dt>Type</dt><dd>Engineering note</dd></div>
+          <div><dt>Reading time</dt><dd>8 min read</dd></div>
+          <div><dt>Author</dt><dd>Carlos Eduardo</dd></div>
+        </dl>
+      </aside>
+    </header>
+    <div class="article-layout shell">
       <article class="article-body">
         <p>Collecting data from one platform is an integration task. Collecting comparable data from seven platforms is a modeling problem. Each source arrives with its own identifiers, timestamps, nesting rules, rate limits, and definitions of a “post” or “comment.” If those differences are flattened too early, useful context disappears. If they are never reconciled, analysis becomes a collection of special cases.</p>
         <p>In the Social Data Pipeline project, I use a layered architecture to preserve both realities: the original source and a consistent analytical view. The goal is not only to move data. It is to make later results traceable back to what was collected, how it was transformed, and which version of the pipeline produced it.</p>
@@ -34,11 +53,11 @@
         <h2>What this architecture enables</h2>
         <p>Once the data layers are stable, downstream systems become simpler. A local LLM classifier can read normalized text without knowing the details of every scraper. An NLI stage can focus on its hypotheses. A Streamlit dashboard can query consistent views rather than reproduce transformation logic.</p>
         <p>The broader lesson is that data architecture shapes the quality of AI evaluation. Traceable inputs make model errors explainable, comparisons repeatable, and results easier to communicate. The pipeline is therefore not a preliminary step around the model — it is part of the model’s evidence.</p>
-        <nav class="article-nav" aria-label="Article navigation"><a href="../index.html">← All notes</a><a href="local-llm-evaluation.html">Next: Local LLM evaluation →</a></nav>
+        <nav class="article-nav" aria-label="Article navigation"><a href="../#writing">← All notes</a><a href="local-llm-evaluation.html?v=scifi-notes-2">Next: Local LLM evaluation →</a></nav>
       </article>
       <aside class="article-aside"><p class="label">Related project</p><p>Explore the public implementation, architecture, and setup notes on GitHub.</p><a href="https://github.com/carlosanjoss/social_data_pipeline" target="_blank" rel="noreferrer">Social Data Pipeline ↗</a></aside>
     </div>
   </main>
-  <footer class="container"><p>© 2026 Carlos Eduardo.</p><a href="../index.html">Home</a></footer>
+  <footer class="site-footer shell" lang="pt-BR"><span>© 2026 Carlos Eduardo</span><a href="#inicio">Voltar ao início</a></footer>
 </body>
 </html>

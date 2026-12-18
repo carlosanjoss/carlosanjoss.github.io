@@ -1,19 +1,18 @@
-@import url("portfolio.css");
-
-.container{width:min(73rem,100% - 3.25rem);margin-inline:auto}
-.site-header{border-bottom:1px solid var(--line)}
-.nav-wrap,.article-nav,footer.container{display:flex;justify-content:space-between;align-items:center;gap:.2rem 1rem;flex-wrap:wrap;padding-block:.62rem}
-.nav-wrap .wordmark{font-weight:740;text-decoration:none}
-.nav-wrap .wordmark span{color:var(--accent);font-family:var(--mono)}
-.nav-wrap nav{display:flex;flex-wrap:wrap;gap:0 1rem}
-.nav-wrap a,.article-nav a,.back,footer.container a{display:inline-flex;align-items:center;min-height:44px}
-.article-header{padding-block:clamp(1.65rem,5vw,3.6rem);border-bottom:1px solid var(--line)}
-.article-header h1{font-size:clamp(2rem,5.2vw,4.4rem);line-height:1.05;margin:.48rem 0 .85rem;max-width:20ch}
-.back{color:var(--muted);margin-bottom:1rem}
-.kicker{color:var(--accent);font:700 .82rem/1.55 var(--mono);text-transform:uppercase;letter-spacing:.06em}
-.article-deck{color:var(--muted);max-width:52ch;font-size:clamp(1.06rem,2vw,1.3rem)}
-.article-meta{display:flex;gap:.28rem 1rem;flex-wrap:wrap;color:var(--muted);margin-top:1.15rem;font-size:.85rem}
-.article-layout{display:grid;grid-template-columns:minmax(0,44rem) minmax(0,20rem);align-items:start;gap:2.5rem;padding-block:2.1rem 3.2rem}
+.article-header{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(13rem,.74fr);gap:1.15rem clamp(1.1rem,4vw,3.6rem);align-items:end;padding-block:clamp(1.6rem,6vw,4.5rem) clamp(1.35rem,4vw,2.7rem);border-bottom:1px solid var(--accent)}
+.article-header h1{font-size:clamp(2.05rem,5.2vw,4.65rem);line-height:1.03;margin:.37rem 0 .85rem;max-width:19ch}
+.back{display:inline-flex;align-items:center;color:var(--muted);min-height:44px;margin-bottom:.55rem;font-weight:640}
+.article-deck{color:var(--muted);max-width:53ch;font-size:clamp(1.04rem,2vw,1.25rem)}
+.note-panel{position:relative;min-width:0;padding:1rem 1.2rem;border:1px solid var(--line);background-color:var(--panel);background-image:linear-gradient(#20333a55 1px,transparent 1px),linear-gradient(90deg,#20333a55 1px,transparent 1px);background-size:24px 24px}
+.note-panel::before,.note-panel::after{position:absolute;content:"";width:1rem;height:1rem;pointer-events:none}
+.note-panel::before{left:-1px;top:-1px;border-top:1px solid var(--accent);border-left:1px solid var(--accent)}
+.note-panel::after{right:-1px;bottom:-1px;border-right:1px solid var(--accent);border-bottom:1px solid var(--accent)}
+.note-panel-heading,.article-meta>div{display:flex;justify-content:space-between;align-items:baseline;gap:.3rem .75rem;flex-wrap:wrap}
+.note-panel-heading{font-size:.96rem;margin-bottom:.55rem}
+.note-panel-heading span{color:var(--amber);font:700 .78rem/1.5 var(--mono);font-variant-numeric:tabular-nums}
+.article-meta>div{border-top:1px solid var(--line);padding-block:.43rem}
+.article-meta dt{font:650 .81rem/1.55 var(--mono);color:var(--accent)}
+.article-meta dd{font-size:.91rem}
+.article-layout{display:grid;grid-template-columns:minmax(0,44rem) minmax(13rem,20rem);align-items:start;gap:1.5rem clamp(1.3rem,4vw,3rem);padding-block:2.1rem 3.2rem}
 .article-body{line-height:1.76;overflow-wrap:anywhere}
 .article-body p,.article-body li{max-width:68ch}
 .article-body h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:1.75rem 0 .6rem}
@@ -23,9 +22,13 @@
 .article-body blockquote{margin:1rem 0;padding:1rem 1.15rem;border-left:2px solid var(--accent);background:var(--panel)}
 .article-body pre{overflow:auto;padding:1rem;border:1px solid var(--line);background:var(--panel);font:.88rem/1.5 var(--mono)}
 .article-body code{font-family:var(--mono)}
-.article-nav{margin-top:2rem;border-top:1px solid var(--line);color:var(--accent)}
+.article-nav{display:flex;justify-content:space-between;align-items:center;gap:.2rem 1rem;flex-wrap:wrap;margin-top:2rem;border-top:1px solid var(--line);color:var(--accent)}
+.article-nav a{display:inline-flex;align-items:center;min-height:44px}
 .article-aside{background:var(--panel);border-left:2px solid var(--line);padding:1.05rem 1.2rem;overflow-wrap:anywhere}
 .article-aside p{margin-bottom:.6rem}
 .article-aside a{color:var(--accent)}
-footer.container{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
-@media(max-width:760px){.container{width:calc(100% - 2.05rem)}.article-layout{grid-template-columns:minmax(0,1fr);gap:1rem}}
+@media(max-width:760px){
+ .article-header,.article-layout{grid-template-columns:minmax(0,1fr)}
+ .article-layout{gap:1rem}
+}
+@media print{.note-panel{background-image:none}}

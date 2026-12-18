@@ -7,14 +7,33 @@
   <meta property="og:title" content="Adaptive Thresholds for Voice Authentication"><meta property="og:description" content="Normalized embeddings, personalized centroids, and inter-user separation for speaker authentication."><meta property="og:type" content="article">
   <meta name="theme-color" content="#0c151b">
   <link rel="icon" href="../assets/portfolio-scifi-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../notes.css">
+  <link rel="stylesheet" href="../portfolio.css?v=scifi-notes-2">
+  <link rel="stylesheet" href="../notes.css?v=scifi-notes-2">
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#content">Skip to main content</a>
-  <header class="site-header"><div class="container nav-wrap"><a class="wordmark" href="../index.html">Carlos Eduardo<span>/notes</span></a><nav aria-label="Primary navigation"><a href="../index.html#writing">Writing</a><a href="../index.html#projects">Projects</a><a href="../index.html#about">About</a></nav></div></header>
+  <header class="site-head shell" lang="pt-BR">
+    <a href="../#inicio" class="wordmark"><span class="logomark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 12V5h7M24 16v7h-7M5 23l18-18M15 5h8v8" stroke="currentColor" stroke-width="1.5"/></svg></span> Carlos Eduardo</a>
+    <nav aria-label="Navegação principal"><a href="../#projetos">Projetos</a><a href="../#experiencia">Experiência</a><a href="../#writing">Notas</a><a href="../#contato">Contato</a></nav>
+  </header>
   <main id="content" tabindex="-1">
-    <header class="article-header"><div class="container"><a class="back" href="../index.html">← Back to all notes</a><p class="kicker">Embeddings · Biometrics</p><h1>Adaptive thresholds for voice authentication</h1><p class="article-deck">A speaker is not one vector, and authentication is not one similarity score. A stronger system models variation, uncertainty, and separation from other users.</p><div class="article-meta"><span>Technical note</span><span>6 min read</span><span>Carlos Eduardo</span></div></div></header>
-    <div class="article-layout container">
+    <header class="article-header shell" aria-labelledby="note-title">
+      <div class="article-intro">
+        <a class="back" href="../#writing">Back to all notes</a>
+        <p class="label kicker">Embeddings · Biometrics</p>
+        <h1 id="note-title">Adaptive thresholds for voice authentication</h1>
+        <p class="article-deck">A speaker is not one vector, and authentication is not one similarity score. A stronger system models variation, uncertainty, and separation from other users.</p>
+      </div>
+      <aside class="note-panel" aria-label="Reading information">
+        <div class="note-panel-heading"><strong>Technical notes</strong><span>03 / 03</span></div>
+        <dl class="article-meta">
+          <div><dt>Type</dt><dd>Technical note</dd></div>
+          <div><dt>Reading time</dt><dd>6 min read</dd></div>
+          <div><dt>Author</dt><dd>Carlos Eduardo</dd></div>
+        </dl>
+      </aside>
+    </header>
+    <div class="article-layout shell">
       <article class="article-body">
         <p>Voice authentication starts with a useful abstraction: map an audio sample to a high-dimensional embedding. Similar voices should land near one another, and different speakers should be separated. The difficulty is turning that geometry into a dependable decision.</p>
         <p>In Voice-ID, a pretrained speaker encoder maps each sample into a 256-dimensional vector. Every embedding is L2-normalized, placing it on the unit hypersphere. That makes cosine similarity a natural comparison: for normalized vectors, it is simply their dot product.</p>
@@ -34,11 +53,11 @@
         <h2>The wider lesson for embedding systems</h2>
         <p>The same pattern appears in many retrieval and recognition systems: normalize the representation, model each entity with multiple observations, estimate its variability, and compare the leading candidate against alternatives. The embedding creates the space; the decision policy makes that space useful.</p>
         <p>Voice-ID is an exploration of that boundary between representation learning and statistical decision-making — where a vector becomes an identity claim only after it passes a transparent, adaptive rule.</p>
-        <nav class="article-nav" aria-label="Article navigation"><a href="local-llm-evaluation.html">← Local LLM evaluation</a><a href="../index.html">All notes →</a></nav>
+        <nav class="article-nav" aria-label="Article navigation"><a href="local-llm-evaluation.html?v=scifi-notes-2">← Local LLM evaluation</a><a href="../#writing">All notes →</a></nav>
       </article>
       <aside class="article-aside"><p class="label">Related project</p><p>Explore the embedding model, adaptive threshold logic, and system architecture.</p><a href="https://github.com/carlosanjoss/voice-id" target="_blank" rel="noreferrer">Voice-ID ↗</a></aside>
     </div>
   </main>
-  <footer class="container"><p>© 2026 Carlos Eduardo.</p><a href="../index.html">Home</a></footer>
+  <footer class="site-footer shell" lang="pt-BR"><span>© 2026 Carlos Eduardo</span><a href="#inicio">Voltar ao início</a></footer>
 </body>
 </html>

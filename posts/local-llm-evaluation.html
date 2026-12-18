@@ -7,14 +7,33 @@
   <meta property="og:title" content="Evaluating Local LLMs Beyond Accuracy"><meta property="og:description" content="Structured inference, metrics, error analysis, NLI, and reproducible evaluation."><meta property="og:type" content="article">
   <meta name="theme-color" content="#0c151b">
   <link rel="icon" href="../assets/portfolio-scifi-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../notes.css">
+  <link rel="stylesheet" href="../portfolio.css?v=scifi-notes-2">
+  <link rel="stylesheet" href="../notes.css?v=scifi-notes-2">
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#content">Skip to main content</a>
-  <header class="site-header"><div class="container nav-wrap"><a class="wordmark" href="../index.html">Carlos Eduardo<span>/notes</span></a><nav aria-label="Primary navigation"><a href="../index.html#writing">Writing</a><a href="../index.html#projects">Projects</a><a href="../index.html#about">About</a></nav></div></header>
+  <header class="site-head shell" lang="pt-BR">
+    <a href="../#inicio" class="wordmark"><span class="logomark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 12V5h7M24 16v7h-7M5 23l18-18M15 5h8v8" stroke="currentColor" stroke-width="1.5"/></svg></span> Carlos Eduardo</a>
+    <nav aria-label="Navegação principal"><a href="../#projetos">Projetos</a><a href="../#experiencia">Experiência</a><a href="../#writing">Notas</a><a href="../#contato">Contato</a></nav>
+  </header>
   <main id="content" tabindex="-1">
-    <header class="article-header"><div class="container"><a class="back" href="../index.html">← Back to all notes</a><p class="kicker">LLM Evaluation · NLP</p><h1>Evaluating local LLMs beyond a single accuracy score</h1><p class="article-deck">Reliable evaluation starts before the metric: with structured outputs, explicit failure states, versioned prompts, and evidence that survives every experiment.</p><div class="article-meta"><span>Research note</span><span>7 min read</span><span>Carlos Eduardo</span></div></div></header>
-    <div class="article-layout container">
+    <header class="article-header shell" aria-labelledby="note-title">
+      <div class="article-intro">
+        <a class="back" href="../#writing">Back to all notes</a>
+        <p class="label kicker">LLM Evaluation · NLP</p>
+        <h1 id="note-title">Evaluating local LLMs beyond a single accuracy score</h1>
+        <p class="article-deck">Reliable evaluation starts before the metric: with structured outputs, explicit failure states, versioned prompts, and evidence that survives every experiment.</p>
+      </div>
+      <aside class="note-panel" aria-label="Reading information">
+        <div class="note-panel-heading"><strong>Technical notes</strong><span>02 / 03</span></div>
+        <dl class="article-meta">
+          <div><dt>Type</dt><dd>Research note</dd></div>
+          <div><dt>Reading time</dt><dd>7 min read</dd></div>
+          <div><dt>Author</dt><dd>Carlos Eduardo</dd></div>
+        </dl>
+      </aside>
+    </header>
+    <div class="article-layout shell">
       <article class="article-body">
         <p>A local language model can return an answer that looks plausible while still being impossible to evaluate consistently. Free-form responses hide ambiguity in formatting, skipped fields, contradictory labels, and silent failures. Before comparing models, I first make the inference process measurable.</p>
         <p>In the Gemma Hate Inference project, the model produces structured decisions for Portuguese-language content. The pipeline separates the binary decision from the detailed category stage and validates the result before persistence. Invalid JSON, inconsistent fields, and server errors remain errors; they are not quietly converted into negative predictions.</p>
@@ -35,11 +54,11 @@
         <h2>The practical evaluation loop</h2>
         <p>A useful loop is simple: freeze the dataset, version the configuration, run inference, calculate metrics, inspect errors, revise one variable, and rerun. The discipline comes from changing one thing at a time and preserving enough metadata to explain the difference.</p>
         <p>Local LLM evaluation is therefore both a modeling task and an engineering task. Strong metrics begin with dependable data contracts, explicit error semantics, and a traceable experiment history.</p>
-        <nav class="article-nav" aria-label="Article navigation"><a href="social-data-pipeline.html">← Data pipeline</a><a href="adaptive-voice-authentication.html">Next: Voice authentication →</a></nav>
+        <nav class="article-nav" aria-label="Article navigation"><a href="social-data-pipeline.html?v=scifi-notes-2">← Data pipeline</a><a href="adaptive-voice-authentication.html?v=scifi-notes-2">Next: Voice authentication →</a></nav>
       </article>
       <aside class="article-aside"><p class="label">Related projects</p><p>See the structured local inference and NLI evaluation implementations.</p><a href="https://github.com/carlosanjoss/gema_hate" target="_blank" rel="noreferrer">Gemma Hate Inference ↗</a><br><a href="https://github.com/carlosanjoss/nli_radar" target="_blank" rel="noreferrer">NLI Radar ↗</a></aside>
     </div>
   </main>
-  <footer class="container"><p>© 2026 Carlos Eduardo.</p><a href="../index.html">Home</a></footer>
+  <footer class="site-footer shell" lang="pt-BR"><span>© 2026 Carlos Eduardo</span><a href="#inicio">Voltar ao início</a></footer>
 </body>
 </html>
