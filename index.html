@@ -5,40 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Carlos Eduardo | Ciência de dados e PLN</title>
   <meta name="description" content="Projetos de Carlos Eduardo de Melo Pereira dos Anjos em ciência de dados, processamento de linguagem natural e engenharia de dados.">
-  <meta name="theme-color" content="#edede5">
+  <meta name="theme-color" content="#0c151b">
   <meta property="og:title" content="Carlos Eduardo | Ciência de dados e PLN">
   <meta property="og:description" content="Pipelines de dados, avaliação de modelos em português e produtos analíticos.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://carlosanjoss.github.io/">
+  <meta property="og:image" content="https://carlosanjoss.github.io/assets/portfolio-scifi-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfólio de Carlos Eduardo: ciência de dados, engenharia e PLN.">
+  <link rel="icon" href="assets/portfolio-scifi-icon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://carlosanjoss.github.io/">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=scifi">
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-head shell">
-    <a href="#inicio" class="wordmark">Carlos Eduardo<span aria-hidden="true">.</span></a>
-    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></nav>
+    <a href="#inicio" class="wordmark"><span class="logomark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 12V5h7M24 16v7h-7M5 23l18-18M15 5h8v8" stroke="currentColor" stroke-width="1.5"/></svg></span> Carlos Eduardo</a>
+    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a><a href="#writing">Notas</a><a href="#contato">Contato</a></nav>
   </header>
 
   <main id="conteudo" tabindex="-1">
     <section id="sobre" class="hero shell" aria-labelledby="intro-title">
       <span id="about"></span>
       <div class="hero-main">
-        <p class="label">Portfólio de ciência de dados</p>
-        <h1 id="intro-title">Carlos<br>Eduardo<span>.</span></h1>
-      </div>
-      <div class="hero-side">
+        <p class="label hero-label">Portfólio <span aria-hidden="true">/</span> Ciência de dados</p>
+        <h1 id="intro-title">Carlos <br>Eduardo<span aria-hidden="true">.</span></h1>
         <p class="lede">Construo pipelines de dados e avalio modelos que trabalham com texto em português.</p>
-        <p>Sou formado em Matemática e mestrando em Computação na UFS. Meu trabalho hoje vai da coleta de dados à avaliação de modelos de linguagem e à construção de ferramentas de análise.</p>
-        <div class="links"><a href="#projetos">Explorar projetos</a><a href="assets/curriculo-carlos-eduardo.pdf" download>Baixar currículo <span class="file-type">PDF</span></a></div>
+        <p class="bio">Sou formado em Matemática e mestrando em Computação na UFS. Meu trabalho vai da coleta de dados à avaliação de modelos de linguagem e à construção de ferramentas de análise.</p>
+        <div class="links hero-links"><a class="primary" href="#projetos">Explorar projetos</a><a class="secondary" href="assets/curriculo-carlos-eduardo.pdf" download>Baixar currículo <span class="file-type">PDF</span></a></div>
       </div>
+      <figure class="architecture">
+        <figcaption><span>Social Data Pipeline</span><span class="figure-kind">Arquitetura</span></figcaption>
+        <ol class="flow">
+          <li><span class="flow-key" aria-hidden="true">01</span><div><strong>Coleta</strong><small>Dados de 7 plataformas</small></div></li>
+          <li><span class="flow-key" aria-hidden="true">02</span><div><strong>MongoDB</strong><small>534.159 registros brutos</small></div></li>
+          <li><span class="flow-key" aria-hidden="true">03</span><div><strong>PostgreSQL</strong><small>401.905 registros validados</small></div></li>
+          <li><span class="flow-key" aria-hidden="true">04</span><div><strong>DuckDB</strong><small>Consultas e agregações</small></div></li>
+        </ol>
+        <div class="figure-foot"><span>Volumes reportados no projeto</span><a href="#pipeline">Ver o estudo</a></div>
+      </figure>
       <div class="byline"><span>Carlos Eduardo de Melo Pereira dos Anjos</span><span>Aracaju, Sergipe</span></div>
     </section>
 
     <section id="projetos" class="projects shell" aria-labelledby="projects-title">
       <span id="projects"></span>
       <header class="section-head">
-        <h2 id="projects-title">Projetos selecionados</h2>
+        <div><p class="label section-index">01 / Projetos</p><h2 id="projects-title">Projetos selecionados</h2></div>
         <p>Engenharia de dados, PLN e produto</p>
       </header>
 
@@ -50,10 +63,13 @@
           <p>O pipeline mantém os dados brutos no MongoDB, normaliza e valida os registros em PostgreSQL e carrega um modelo dimensional no DuckDB para consultas analíticas.</p>
           <div class="links"><a href="https://github.com/carlosanjoss/social_data_pipeline">Código no GitHub</a><a href="posts/social-data-pipeline.html">Nota técnica <span class="file-type">EN</span></a></div>
         </div>
-        <aside class="numbers" aria-label="Volumes da base">
-          <div><strong>534.159</strong><span>registros brutos</span></div>
-          <div><strong>401.905</strong><span>registros validados</span></div>
-          <p>Volumes reportados para o projeto. Não representam uma contagem em tempo real.</p>
+        <aside class="spec" aria-label="Recorte técnico">
+          <p class="label">Recorte técnico</p>
+          <dl>
+            <div><dt>Escopo</dt><dd>Textos em português</dd></div>
+            <div><dt>Validação</dt><dd>Deduplicação por identificador de origem</dd></div>
+            <div><dt>Saída</dt><dd>Modelo dimensional em DuckDB</dd></div>
+          </dl>
         </aside>
       </article>
 
@@ -81,7 +97,7 @@
     </section>
 
     <section id="experiencia" class="experience shell" aria-labelledby="experience-title">
-      <header class="section-head"><h2 id="experience-title">Experiência</h2></header>
+      <header class="section-head"><div><p class="label section-index">02 / Trajetória</p><h2 id="experience-title">Experiência</h2></div></header>
       <dl class="experience-list">
         <div><dt>Universidade Federal de Sergipe</dt><dd>Pesquisa em computação e PLN. Pipelines de coleta e validação, inferência e painéis para análise de discurso de ódio.</dd></div>
         <div><dt>Avanço Concursos</dt><dd>Dados comerciais e educacionais. ETL, modelagem para Power BI e acompanhamento de indicadores.</dd></div>
@@ -93,7 +109,7 @@
     </section>
 
     <section id="writing" class="notes shell" aria-labelledby="notes-title">
-      <header class="section-head"><h2 id="notes-title">Notas técnicas</h2><p>Textos em inglês</p></header>
+      <header class="section-head"><div><p class="label section-index">03 / Publicações</p><h2 id="notes-title">Notas técnicas</h2></div><p>Textos em inglês</p></header>
       <ul>
         <li><a href="posts/social-data-pipeline.html">Building a multi-source social data pipeline</a></li>
         <li><a href="posts/local-llm-evaluation.html">Evaluating local LLMs beyond a single accuracy score</a></li>
@@ -103,7 +119,7 @@
 
     <section id="contato" class="contact" aria-labelledby="contact-title">
       <div class="shell contact-inner">
-        <div><p class="label">Contato</p><h2 id="contact-title">Vamos conversar?</h2></div>
+        <div><p class="label section-index">04 / Contato</p><h2 id="contact-title">Vamos conversar?</h2></div>
         <div><a class="email" href="mailto:carlosdeemelo@gmail.com">carlosdeemelo@gmail.com</a><div class="links"><a href="https://github.com/carlosanjoss">GitHub</a><a href="https://www.linkedin.com/in/carlos-eduardo-de-melo-pereira-dos-anjos-7416bb205/">LinkedIn</a><a href="assets/curriculo-carlos-eduardo.pdf" download>Currículo <span class="file-type">PDF</span></a></div></div>
       </div>
     </section>
